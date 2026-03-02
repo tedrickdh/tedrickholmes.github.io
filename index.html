@@ -1,0 +1,213 @@
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Home">
+      <link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+      <span class="brand__mark" aria-hidden="true">TH</span>
+      <span class="brand__text">
+        <strong id="brandName">Tedrick Holmes</strong>
+        <small id="brandTag">Author • Educator • Builder</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#books">Books</a>
+      <a href="#projects">Projects</a>
+      <a href="#press">Press</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="themeToggle" class="btn btn--ghost" type="button" aria-label="Toggle theme">
+        <span class="icon" aria-hidden="true">◐</span><span class="hide-sm">Theme</span>
+      </button>
+      <a id="ctaPrimary" class="btn" href="#books">Explore Books</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <div class="kicker" id="heroKicker">New & Notable</div>
+        <h1 id="heroTitle">Stories that build power, purpose, and possibility.</h1>
+        <p id="heroSubtitle">
+          Author + educator focused on community, culture, and systems that help people thrive.
+        </p>
+
+        <div class="hero__buttons">
+          <a id="heroBtn1" class="btn" href="#books">Browse Books</a>
+          <a id="heroBtn2" class="btn btn--ghost" href="#contact">Book Me</a>
+        </div>
+
+        <div class="hero__cards" id="heroCards"></div>
+      </div>
+
+      <aside class="hero__panel">
+        <div class="panel">
+          <div class="panel__top">
+            <h3 id="panelTitle">Featured</h3>
+            <p id="panelDesc">A quick snapshot of what I’m working on right now.</p>
+          </div>
+
+          <div class="panel__feature" id="panelFeature"></div>
+
+          <div class="panel__social">
+            <h4>Connect</h4>
+            <div class="social" id="socialLinks"></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <h2>About</h2>
+        <p id="aboutLead">
+          I write at the intersection of education, leadership, culture, and community transformation.
+        </p>
+      </div>
+
+      <div class="grid grid--2">
+        <article class="card">
+          <h3>Bio</h3>
+          <p id="bioText"></p>
+          <div class="pillrow" id="bioPills"></div>
+        </article>
+
+        <article class="card">
+          <h3>What I speak on</h3>
+          <ul class="list" id="topicsList"></ul>
+          <div class="note" id="bioNote"></div>
+        </article>
+      </div>
+
+      <div class="grid grid--3" id="highlightsGrid"></div>
+    </section>
+
+    <!-- BOOKS -->
+    <section class="section" id="books">
+      <div class="section__head">
+        <h2>Books</h2>
+        <p id="booksLead">Browse titles, tap for details, and jump to your preferred retailer.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <input id="bookSearch" type="search" placeholder="Search books (title, topic)..." />
+        </div>
+        <div class="chips" id="genreChips"></div>
+      </div>
+
+      <div class="grid grid--cards" id="booksGrid"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__head">
+        <h2>Projects</h2>
+        <p id="projectsLead">Work that extends beyond the page—community, education, and systems-building.</p>
+      </div>
+
+      <div class="grid grid--2" id="projectsGrid"></div>
+    </section>
+
+    <!-- PRESS -->
+    <section class="section" id="press">
+      <div class="section__head">
+        <h2>Press & Profiles</h2>
+        <p>Public profiles and interviews.</p>
+      </div>
+
+      <div class="grid grid--3" id="pressGrid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="section__head">
+        <h2>Contact</h2>
+        <p id="contactLead">For speaking, workshops, partnerships, or media—reach out below.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <article class="card">
+          <h3>Quick links</h3>
+          <div class="stack" id="contactLinks"></div>
+          <div class="divider"></div>
+          <h3>Newsletter</h3>
+          <p class="muted">Drop your email here (demo form). Wire to Mailchimp/ConvertKit later.</p>
+          <form class="form" onsubmit="event.preventDefault(); window.toast('Thanks! (demo) Wire this to your email platform.');">
+            <label>
+              <span>Email</span>
+              <input type="email" placeholder="you@example.com" required />
+            </label>
+            <button class="btn" type="submit">Subscribe</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <h3>Message me</h3>
+          <form class="form" id="contactForm">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>What’s this about?</span>
+              <select name="topic">
+                <option>Speaking / Workshop</option>
+                <option>Media / Interview</option>
+                <option>Partnership</option>
+                <option>Books</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="6" placeholder="Tell me what you need..." required></textarea>
+            </label>
+            <button class="btn" type="submit">Send (demo)</button>
+            <p class="muted tiny">This demo doesn’t send email yet—CodePen can’t securely email without a backend.</p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__left">
+        <strong id="footerName">Tedrick Holmes</strong>
+        <span class="muted">© <span id="year"></span></span>
+      </div>
+      <div class="footer__right muted">
+        Built for CodePen • Lightweight • Easy to customize
+      </div>
+    </div>
+  </footer>
+
+  <!-- modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__overlay" data-close="1"></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" data-close="1" aria-label="Close">✕</button>
+      <div class="modal__content">
+        <div class="modal__media" id="modalMedia"></div>
+        <div class="modal__body">
+          <h3 id="modalTitle"></h3>
+          <p id="modalMeta" class="muted tiny"></p>
+          <p id="modalDesc"></p>
+          <div class="stack" id="modalLinks"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
