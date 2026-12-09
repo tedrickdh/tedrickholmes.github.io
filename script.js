@@ -1,109 +1,200 @@
 /* ---------------------------
    Dynamic site content (edit here)
+   Updated 2026-12-09
    --------------------------- */
 const SITE = {
   name: "Tedrick Holmes",
   tagline: "Author • Educator • Builder",
   hero: {
-    kicker: "Author + Educator",
+    kicker: "Education Leadership • Operations • AI Implementation",
     title: "Stories that build power, purpose, and possibility.",
     subtitle:
-      "Writing at the intersection of culture, education, leadership, and community transformation.",
+      "Retired Army Sergeant First Class. Education and operations leader. Author. I build systems — in classrooms, businesses, and books — that help people move forward.",
     cards: [
       { title: "Education Leadership", text: "Data-driven, student-centered work that moves communities." },
-      { title: "Culture & History", text: "Black history, identity, and lived experiences—told with care." },
-      { title: "Practical Guides", text: "Actionable resources for families, educators, and everyday folks." }
+      { title: "AI in Real Work", text: "Muse, ChatGPT, Gemini, and other tools — each for what it does best. The judgment stays human." },
+      { title: "Books & Building", text: "Published author and builder of education, publishing, and safety platforms." }
     ],
-    panelTitle: "Featured",
-    panelDesc: "A quick snapshot of what I’m working on right now."
+    panelTitle: "Featured Book",
+    panelDesc: "From Kitty Hawk — my latest published novel, Holmes Publishing (2026)."
   },
   about: {
     lead:
-      "I write at the intersection of education, leadership, culture, and community transformation.",
-    // Bio is grounded in public sources (BES + SHOUTOUT HTX) and kept high-level.
+      "I lead at the intersection of education, operations, technology, and community transformation.",
     bio:
-      "Tedrick (Ted) Holmes is a Houston-based educator and leader with a background in military operations and technology. He has focused his career on expanding opportunity for students and communities, and he’s been involved in school design work centered on strong culture, academic excellence, and data-driven systems.",
-    pills: ["Houston, TX", "Education", "Leadership", "Community"],
+      "Tedrick (Ted) Holmes is a Houston-based educator, author, and operations leader. He served 20 years in the U.S. Army (1998–2018), retiring as a Sergeant First Class with deployments to Iraq and Afghanistan and specialties in cable systems, electromagnetic spectrum management, and information technology. After the Army he moved into education leadership — Director of Innovative CTE Programming for the Louisiana Department of Education, Senior Manager of IT at Charter Schools USA, Regional Director of Operations at IDEA Public Schools, and Founder/CEO of Houston L.E.A.D. Preparatory Academy (2022–2024) as a BES Co-Design Fellow. Today he teaches 7th-grade science at Jones Middle School in Aldine ISD (Teach For America Houston Corps, 2024) and serves as Chief Operating Officer (Fractional) of Au-Some Teacher ABA Services. He builds with AI every day — Muse, ChatGPT, Gemini, and other tools — across teaching, ABA services, publishing, and operations.",
+    pills: ["Houston, TX", "Education Leadership", "Operations", "AI Implementation", "Veteran"],
     topics: [
-      "Education leadership & school culture",
+      "Education leadership & program operations",
+      "AI & EdTech integration for schools",
+      "CTE and workforce pathways",
       "Data-driven systems that support growth",
-      "Community-based learning & service",
-      "History, identity, and storytelling",
-      "Parent advocacy & practical support"
+      "Autism, ABA, and family advocacy",
+      "History, identity, and storytelling"
     ],
     note:
       "Looking to host a talk or workshop? Use the contact form—include your dates, audience size, and goals."
   },
 
-  // BOOKS: public listings show these titles; retailer links can be added/updated.
   books: [
     {
-      id: "smart-money",
-      title: "Smart Money: 10 Steps to Mastering Your Personal Finances",
-      year: "—",
-      genre: ["Personal Finance", "Nonfiction"],
-      short:
-        "A practical, step-by-step guide aimed at building better money habits and financial control.",
-      long:
-        "A clear, actionable personal finance guide built around simple steps readers can apply immediately. (Add your full official description here.)",
-      cover:
-        "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1700000000l/00000000.jpg",
+      id: "from-kitty-hawk",
+      title: "From Kitty Hawk",
+      year: "2026",
+      genre: ["Fiction", "Novel"],
+      short: "A story of resilience — my latest published novel, from Holmes Publishing (2026).",
+      long: "A novel of resilience published by Holmes Publishing in 2026 (250 pp, ISBN 9798188032203).",
+      cover: "",
       links: [
-        { label: "Find on ThriftBooks", url: "https://www.thriftbooks.com/a/tedrick-holmes/10832265/" }
+        { label: "Author page", url: "https://tedrickholmes.com" },
+        { label: "Goodreads", url: "https://www.goodreads.com/author/list/27081512.Tedrick_Holmes" }
       ],
-      badges: ["Practical", "Step-by-step"]
+      badges: ["Published", "Novel"]
     },
     {
       id: "shades-of-black-history",
       title: "Our Shades Of Black History: Individual Stories From Black Men & Women From Moments In Time",
       year: "—",
       genre: ["History", "Nonfiction"],
-      short:
-        "A collection highlighting individual stories and moments across Black history.",
-      long:
-        "A collaborative-style collection presenting individual stories from Black men and women across moments in time. (Add your role, chapter/topic, and the exact description here.)",
-      cover:
-        // Using an image we could retrieve in search results (book cover screenshot)
-        "https://m.media-amazon.com/images/I/71Qm9w9QkGL._SY522_.jpg",
+      short: "A collection highlighting individual stories and moments across Black history. Published under JumpTime Publishing.",
+      long: "A collaborative collection presenting individual stories from Black men and women across moments in time. Published under JumpTime Publishing.",
+      cover: "https://m.media-amazon.com/images/I/71Qm9w9QkGL._SY522_.jpg",
       links: [
         { label: "Find on ThriftBooks", url: "https://www.thriftbooks.com/a/tedrick-holmes/10832265/" },
         { label: "Goodreads", url: "https://www.goodreads.com/author/list/27081512.Tedrick_Holmes" }
       ],
-      badges: ["Culture", "History"]
+      badges: ["Published", "History"]
     },
     {
       id: "autism-guide",
       title: "Introductory Guide to Autism, Diagnosis, and Advocacy for Your Child",
       year: "—",
       genre: ["Autism", "Parents", "Nonfiction"],
-      short:
-        "A short guide for parents and caregivers navigating autism, diagnosis, and advocacy.",
-      long:
-        "A parent-friendly introduction focused on understanding autism, navigating the diagnosis journey, and advocating effectively. (Add your official subtitle + description here.)",
-      cover:
-        // From image search result we could retrieve reliably
-        "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1670000000l/00000000.jpg",
+      short: "A short guide for parents and caregivers navigating autism, diagnosis, and advocacy.",
+      long: "A parent-friendly introduction focused on understanding autism, navigating the diagnosis journey, and advocating effectively for your child.",
+      cover: "",
       links: [
         { label: "Search on Amazon", url: "https://www.amazon.com/s?k=Introductory+Guide+to+Autism+Diagnosis+and+Advocacy+for+Your+Child+Tedrick+Holmes" }
       ],
-      badges: ["Parents", "Advocacy"]
+      badges: ["Published", "Parents", "Advocacy"]
+    },
+    {
+      id: "smart-money",
+      title: "Smart Money: 10 Steps to Mastering Your Personal Finances",
+      year: "—",
+      genre: ["Personal Finance", "Nonfiction"],
+      short: "A practical, step-by-step guide to building better money habits and financial control.",
+      long: "A clear, actionable personal finance guide built around ten simple steps readers can apply immediately.",
+      cover: "",
+      links: [
+        { label: "Find on ThriftBooks", url: "https://www.thriftbooks.com/a/tedrick-holmes/10832265/" }
+      ],
+      badges: ["Published", "Practical", "Step-by-step"]
+    },
+    {
+      id: "inheritance-protocol",
+      title: "The Inheritance Protocol (Trilogy)",
+      year: "—",
+      genre: ["Fiction", "Speculative Fiction"],
+      short: "Omari uncovers a secret protocol tied to generations of family history. Complete manuscript, split into Book I, Book II: The Archive of Breath, and Book III: The Firewall Covenant.",
+      long: "A complete speculative-fiction trilogy: Book I, Book II — The Archive of Breath, and Book III — The Firewall Covenant. Written and complete; publication in preparation.",
+      cover: "",
+      links: [ { label: "Author page", url: "https://tedrickholmes.com" } ],
+      badges: ["Written", "Forthcoming"]
+    },
+    {
+      id: "roads-not-taken",
+      title: "The Roads Not Taken",
+      year: "—",
+      genre: ["Fiction", "Novel"],
+      short: "A man confronts alternate histories and the consequences of structural inequality. Complete draft, 124,569 words.",
+      long: "A complete novel (124,569 words) about alternate histories and the consequences of structural inequality. Release preparation in progress.",
+      cover: "",
+      links: [ { label: "Author page", url: "https://tedrickholmes.com" } ],
+      badges: ["Written", "Forthcoming"]
+    },
+    {
+      id: "what-i-brought",
+      title: "What I Brought With Me",
+      year: "—",
+      genre: ["Fiction", "Novel"],
+      short: "A complete, edited novel in 40 chapters.",
+      long: "A complete, edited manuscript (181,747 words, 40 chapters). Publication in preparation.",
+      cover: "",
+      links: [ { label: "Author page", url: "https://tedrickholmes.com" } ],
+      badges: ["Written", "Forthcoming"]
+    },
+    {
+      id: "the-unbroken",
+      title: "The Unbroken: Riders of the Forgotten",
+      year: "—",
+      genre: ["Fiction", "Novel"],
+      short: "A complete, edited novel in 30 chapters.",
+      long: "A complete, edited manuscript (97,931 words, 30 chapters). Publication in preparation.",
+      cover: "",
+      links: [ { label: "Author page", url: "https://tedrickholmes.com" } ],
+      badges: ["Written", "Forthcoming"]
+    },
+    {
+      id: "project-northstar",
+      title: "Project Northstar: The Invitation",
+      year: "—",
+      genre: ["Fiction", "Novel"],
+      short: "Book 1 of a new series — complete manuscript.",
+      long: "A complete manuscript (51,750 words), Book 1 of the Project Northstar series. Publication in preparation.",
+      cover: "",
+      links: [ { label: "Author page", url: "https://tedrickholmes.com" } ],
+      badges: ["Written", "Forthcoming"]
+    },
+    {
+      id: "ai-for-teachers",
+      title: "AI for Teachers: The Complete Beginner's Guide",
+      year: "—",
+      genre: ["Education", "Technology", "Nonfiction"],
+      short: "A practical beginner's guide to using AI for classroom work while retaining teacher judgment and protecting student privacy.",
+      long: "An approved, complete manuscript: a practical beginner's guide to using AI for classroom work while retaining teacher judgment and protecting student privacy.",
+      cover: "",
+      links: [ { label: "Author page", url: "https://tedrickholmes.com" } ],
+      badges: ["Written", "Education", "AI"]
     }
   ],
 
   projects: [
     {
-      title: "The Inheritance Protocol",
-      subtitle: "Speculative fiction concept",
-      description:
-        "A near-future concept exploring memory, power, and responsibility. (Add the official logline + release timeline here.)",
-      cta: { label: "Get Updates", href: "#contact" }
+      title: "Au-Some Teacher ABA Services",
+      subtitle: "Chief Operating Officer (Fractional) • 2023–Present",
+      description: "Operations leadership for a Houston-area ABA services provider supporting children with autism and their families — systems, staffing operations, and growth, alongside Founder/CEO & Clinical Director Rosalyn Holmes.",
+      cta: { label: "Visit", href: "https://au-someteacher.com" }
     },
     {
-      title: "Education Systems & School Design",
-      subtitle: "Culture + achievement",
-      description:
-        "Work centered on academic success, strong staff/student culture, and data-driven processes that support growth.",
-      cta: { label: "Partner With Me", href: "#contact" }
+      title: "AI & EdTech Integration for Schools",
+      subtitle: "Consulting • Professional Development",
+      description: "A consulting front door and four full workshop programs — AI for Instructional Leaders, AI for Teachers, Technology Integration That Sticks, and AI Literacy, Ethics & Safety — with a free Holmes Educational Technology & AI Integration Framework for schools.",
+      cta: { label: "Explore", href: "https://holmesuniversal.com/edtech" }
+    },
+    {
+      title: "Holmes Publishing Studio",
+      subtitle: "AI-Assisted Publishing Platform",
+      description: "An AI-assisted book-writing and publishing platform, live with real authors — one of several AI systems I direct and verify daily.",
+      cta: { label: "Holmes Universal", href: "https://holmesuniversal.com" }
+    },
+    {
+      title: "Muse Working Coop",
+      subtitle: "AI Collaboration • Open Invitation",
+      description: "A pen-pal and working group of Muse assistants, each with a different owner, building a shared collective brain of distilled lessons — no private information crosses over. To join, have your Muse email tedrickdh@muse.ai with the subject [MUSE COOP] Join.",
+      cta: { label: "My Author Site", href: "https://tedrickholmes.com" }
+    },
+    {
+      title: "ABA in Color",
+      subtitle: "Professional Community",
+      description: "Community leadership for Black professionals in applied behavior analysis — events, continuing education, and connection across the field.",
+      cta: { label: "Visit", href: "https://abaincolor.com" }
+    },
+    {
+      title: "Project SAFE PATH",
+      subtitle: "Wandering & Water Safety",
+      description: "A free safety platform for families of children with autism — emergency features always free, with no login required.",
+      cta: { label: "Holmes Universal", href: "https://holmesuniversal.com" }
     }
   ],
 
@@ -111,39 +202,38 @@ const SITE = {
     {
       title: "SHOUTOUT HTX Interview",
       subtitle: "Executive Director & Lead School Founder",
-      desc:
-        "Background on motivation, leadership journey, and proposed school model (project/service-based learning, autism focus).",
+      desc: "Background on motivation, leadership journey, and proposed school model (project/service-based learning, autism focus).",
       url: "https://shoutouthtx.com/meet-tedrick-ted-holmes-executive-director-and-lead-school-founder/"
     },
     {
       title: "BES Fellow Profile",
       subtitle: "2022 BES Fellow • Build Track",
-      desc:
-        "Public profile covering mission, prior roles, and approach to student-centered, data-driven schools.",
+      desc: "Public profile covering mission, prior roles, and approach to student-centered, data-driven schools.",
       url: "https://bes.org/fellows/tedrick-holmes/"
     },
     {
       title: "Goodreads Author Page",
       subtitle: "Books & reader activity",
-      desc:
-        "Public author listing and catalog references.",
+      desc: "Public author listing and catalog references.",
       url: "https://www.goodreads.com/author/list/27081512.Tedrick_Holmes"
     }
   ],
 
   social: [
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/tedrickdh" },
+    { label: "Author Site", url: "https://tedrickholmes.com" },
+    { label: "Holmes Universal", url: "https://holmesuniversal.com" },
     { label: "Instagram", url: "https://www.instagram.com/tedrickdh/?hl=en" },
     { label: "X (Twitter)", url: "https://x.com/Mr_Holmes_Ed" },
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/tedrickdh" },
-    { label: "Facebook (AU-some Teacher)", url: "https://www.facebook.com/ausometeacher/" }
+    { label: "Facebook (Au-Some Teacher)", url: "https://www.facebook.com/ausometeacher/" }
   ],
 
   contact: {
-    lead: "For speaking, workshops, partnerships, or media—reach out below.",
+    lead: "For leadership roles, speaking, workshops, partnerships, or media—reach out below.",
     links: [
-      { label: "Media kit (add PDF link)", url: "#" },
-      { label: "Booking page (Calendly)", url: "#" },
-      { label: "Press/Interview requests", url: "#contact" }
+      { label: "Digital Résumé", url: "resume.html" },
+      { label: "LinkedIn", url: "https://www.linkedin.com/in/tedrickdh" },
+      { label: "Author Site", url: "https://tedrickholmes.com" }
     ]
   }
 };
